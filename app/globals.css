@@ -128,25 +128,7 @@ main {
   padding: 32px;
 }
 
-/* White "paper" cards for the resume page */
-.card-white {
-  background: #ffffff;
-  border: 1px solid rgba(0, 0, 0, 0.08);
-  border-radius: 24px;
-  padding: 32px;
-  color: #1a1a1a;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
-}
 
-.card-white .opacity-90,
-.card-white .opacity-80 {
-  opacity: 1;
-  color: #333333;
-}
-
-.card-white a.underline {
-  color: #1e4078;
-}
 
 /* HOMEPAGE PHOTO */
 
