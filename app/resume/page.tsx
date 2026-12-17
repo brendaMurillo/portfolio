@@ -25,7 +25,7 @@ export default function ResumePage() {
 
         <div className="mt-8">
           <object
-            data="/B.Murillo-MLResume.pdf"
+            data="/B.Murillo-MLResume.pdf#toolbar=0&navpanes=0&view=FitH"
             type="application/pdf"
             className="w-full rounded-xl"
             style={{ height: "85vh" }}
