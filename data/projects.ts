@@ -20,7 +20,7 @@ export const projects: Project[] = [
       "An industry-sponsored senior capstone: a secure co-parenting communication platform with an AI legal question chatbot.",
     longDescription:
       "Let's Talk is my industry-sponsored senior capstone, where I work as an AI/Software Developer building a secure co-parenting communication platform using React Native, TypeScript, Supabase, and PostgreSQL, with real-time messaging, authentication, and family-based account linking. I implemented database-level authorization with PostgreSQL Row Level Security (RLS) and immutable message history to protect sensitive communications and support future court-aligned records. As part of the platform, I also built a legal question chatbot along with AI-powered de-escalation features using LLM/RAG workflows, including neutral message rewording and source-grounded responses over curated legal information.",
-    image: "/roboclub.jpg",
+    image: "/seniorCapstone.jpg",
     techStack: [
       "React Native",
       "TypeScript",
