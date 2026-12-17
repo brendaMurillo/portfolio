@@ -2,15 +2,16 @@
 export default function ResumePage() {
   return (
     <div className="page-fade flex flex-col items-center gap-10 py-20">
-      <section className="card max-w-4xl w-full text-center">
+      <section className="card-white max-w-4xl w-full text-center">
         <h1 className="text-4xl font-semibold">Resume</h1>
-        <p className="mt-4 opacity-90">Brenda Viviana Murillo</p>
+        <p className="mt-4 opacity-90">Brenda Murillo</p>
+        <p className="mt-1 text-sm opacity-80">Palmdale, CA | (661) 234-1964</p>
 
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <a
             href="/B.Murillo-Resume.pdf"
             download
-            className="inline-flex items-center justify-center rounded-xl bg-[var(--c1)] px-5 py-2.5 text-sm font-medium text-[var(--c5)] transition hover:opacity-90"
+            className="inline-flex items-center justify-center rounded-xl bg-[#1e4078] px-5 py-2.5 text-sm font-medium text-white transition hover:opacity-90"
           >
             Download Resume (PDF)
           </a>
@@ -18,7 +19,7 @@ export default function ResumePage() {
             href="/B.Murillo-Resume.pdf"
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center justify-center rounded-xl border border-[var(--c2)] px-5 py-2.5 text-sm font-medium text-[var(--c2)] transition hover:bg-[var(--c4)]"
+            className="inline-flex items-center justify-center rounded-xl border border-[#1e4078] px-5 py-2.5 text-sm font-medium text-[#1e4078] transition hover:bg-[#1e4078]/10"
           >
             View in New Tab
           </a>
@@ -28,7 +29,7 @@ export default function ResumePage() {
           <object
             data="/B.Murillo-Resume.pdf"
             type="application/pdf"
-            className="w-full rounded-xl border border-white/15"
+            className="w-full rounded-xl border border-black/10"
             style={{ height: "80vh" }}
             aria-label="Brenda Murillo resume PDF preview"
           >
@@ -62,10 +63,18 @@ export default function ResumePage() {
           >
             LinkedIn
           </a>
+          <a
+            href="https://bmurillo-portfolio.vercel.app"
+            target="_blank"
+            rel="noreferrer"
+            className="underline"
+          >
+            Portfolio
+          </a>
         </div>
       </section>
 
-      <section className="card max-w-4xl w-full">
+      <section className="card-white max-w-4xl w-full">
         <h2 className="text-2xl font-semibold text-center">
           Professional Summary
         </h2>
@@ -84,7 +93,7 @@ export default function ResumePage() {
         </p>
       </section>
 
-      <section className="card max-w-4xl w-full">
+      <section className="card-white max-w-4xl w-full">
         <h2 className="text-2xl font-semibold text-center">
           Technical Skills
         </h2>
@@ -138,7 +147,7 @@ export default function ResumePage() {
         </div>
       </section>
 
-      <section className="card max-w-4xl w-full">
+      <section className="card-white max-w-4xl w-full">
         <h2 className="text-2xl font-semibold text-center">Education</h2>
 
         <div className="mt-6 space-y-8">
@@ -171,7 +180,7 @@ export default function ResumePage() {
         </div>
       </section>
 
-      <section className="card max-w-4xl w-full">
+      <section className="card-white max-w-4xl w-full">
         <h2 className="text-2xl font-semibold text-center">
           Experience
         </h2>
@@ -294,7 +303,7 @@ export default function ResumePage() {
         </div>
       </section>
 
-      <section className="card max-w-4xl w-full">
+      <section className="card-white max-w-4xl w-full">
         <h2 className="text-2xl font-semibold text-center">
           Research &amp; Machine Learning Projects
         </h2>
