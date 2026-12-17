@@ -9,8 +9,8 @@ export default function HomePage() {
 
   const images = [
     {
-      src: "/IMG_1092.jpg",
-      alt: "Brenda Viviana Murillo at CSUB",
+      src: "/presentingLT.jpeg",
+      alt: "Brenda Viviana Murillo presenting Let's Talk",
     },
     {
       src: "/roboclub.jpg",
@@ -19,6 +19,10 @@ export default function HomePage() {
     {
       src: "/humanoidrobo.jpeg",
       alt: "Tony Pi humanoid robot",
+    },
+    {
+      src: "/IMG_1092.jpg",
+      alt: "Brenda Viviana Murillo at CSUB",
     },
     {
       src: "/presentation.png",
