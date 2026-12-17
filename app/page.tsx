@@ -39,7 +39,9 @@ export default function HomePage() {
   };
 
   const frontImage = images[frontIndex];
-  const backImage = images[(frontIndex + 1) % images.length];
+  // Back photo shows the PREVIOUS image (the one just viewed) so the peek
+  // never previews the next front — each tap reveals a genuinely new photo.
+  const backImage = images[(frontIndex - 1 + images.length) % images.length];
 
   return (
     <div className="page-fade">
