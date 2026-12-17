@@ -9,14 +9,14 @@ export default function ResumePage() {
 
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <a
-            href="/B.Murillo-Resume.pdf"
+            href="/B.Murillo-MLResume.pdf"
             download
             className="inline-flex items-center justify-center rounded-xl bg-[#1e4078] px-5 py-2.5 text-sm font-medium text-white transition hover:opacity-90"
           >
             Download Resume (PDF)
           </a>
           <a
-            href="/B.Murillo-Resume.pdf"
+            href="/B.Murillo-MLResume.pdf"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center justify-center rounded-xl border border-[#1e4078] px-5 py-2.5 text-sm font-medium text-[#1e4078] transition hover:bg-[#1e4078]/10"
@@ -27,7 +27,7 @@ export default function ResumePage() {
 
         <div className="mt-8">
           <object
-            data="/B.Murillo-Resume.pdf"
+            data="/B.Murillo-MLResume.pdf"
             type="application/pdf"
             className="w-full rounded-xl border border-black/10"
             style={{ height: "80vh" }}
@@ -35,7 +35,7 @@ export default function ResumePage() {
           >
             <p className="p-6 opacity-90">
               Your browser can&rsquo;t display the embedded PDF.{" "}
-              <a href="/B.Murillo-Resume.pdf" download className="underline">
+              <a href="/B.Murillo-MLResume.pdf" download className="underline">
                 Download the resume (PDF)
               </a>{" "}
               instead.
@@ -81,27 +81,35 @@ export default function ResumePage() {
 
         <div className="mt-6 grid gap-6">
           <div>
-            <h3 className="text-xl font-medium">Programming &amp; Data</h3>
+            <h3 className="text-xl font-medium">Programming</h3>
             <p className="mt-2 opacity-90">
-              Python (pandas, NumPy, SciPy, scikit-learn), SQL, R, TypeScript
+              Python, C, Java, JavaScript, TypeScript, SQL, R, PHP
             </p>
           </div>
 
           <div>
-            <h3 className="text-xl font-medium">Analysis</h3>
+            <h3 className="text-xl font-medium">
+              Machine Learning &amp; Data Science
+            </h3>
             <p className="mt-2 opacity-90">
-              Data cleaning, data validation, EDA, descriptive and inferential
-              statistics, hypothesis testing, correlation, chi-square, linear
-              regression, feature engineering, model evaluation
+              scikit-learn, XGBoost, pandas, NumPy, feature engineering, model
+              tuning, model evaluation, statistical analysis
             </p>
           </div>
 
           <div>
-            <h3 className="text-xl font-medium">Tools &amp; Systems</h3>
+            <h3 className="text-xl font-medium">AI</h3>
             <p className="mt-2 opacity-90">
-              Tableau, Excel, Matplotlib, ggplot2, Jupyter, PostgreSQL, MySQL,
-              Linux (coursework and lab experience), Git/GitHub, Microsoft
-              Office (Word, PowerPoint, Outlook)
+              Computer Vision, LLMs, RAG, Agentic AI, LangGraph, Chroma,
+              Multimodal AI
+            </p>
+          </div>
+
+          <div>
+            <h3 className="text-xl font-medium">Databases &amp; Development</h3>
+            <p className="mt-2 opacity-90">
+              PostgreSQL, MySQL, MongoDB, Supabase, React Native, Git/GitHub,
+              Gradio
             </p>
           </div>
         </div>
@@ -141,42 +149,6 @@ export default function ResumePage() {
         <div className="mt-6 space-y-8">
           <div>
             <h3 className="text-xl font-medium">
-              Data Analyst Workshop &mdash; Data Analyst Trainee
-            </h3>
-            <p className="mt-2 opacity-90">Lancaster, CA | June 2026</p>
-            <ul className="mt-3 list-disc pl-6 opacity-90 leading-relaxed">
-              <li>
-                Built 10+ interactive Tableau and Excel dashboards; used SQL and
-                Python to clean, validate, aggregate, and analyze datasets for
-                trends and decision-making.
-              </li>
-              <li>
-                Analyzed a 5,811-record air-quality and health dataset using
-                pandas, NumPy, and SciPy; performed missing-value, duplicate,
-                and IQR outlier checks.
-              </li>
-            </ul>
-          </div>
-
-          <div>
-            <h3 className="text-xl font-medium">
-              Handshake AI &mdash; AI Data Evaluator
-            </h3>
-            <p className="mt-2 opacity-90">Remote | February 2026 &ndash; Present</p>
-            <ul className="mt-3 list-disc pl-6 opacity-90 leading-relaxed">
-              <li>
-                Evaluate text, image, and audio datasets to improve machine
-                learning training quality.
-              </li>
-              <li>
-                Validate annotations and identify inconsistencies to support
-                high-quality AI model development.
-              </li>
-            </ul>
-          </div>
-
-          <div>
-            <h3 className="text-xl font-medium">
               Let&rsquo;s Talk &mdash; AI/Software Developer
             </h3>
             <p className="mt-2 opacity-90">
@@ -204,6 +176,42 @@ export default function ResumePage() {
                 Implementing PostgreSQL Row Level Security and immutable message
                 history to protect private conversations and support auditable
                 records.
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="text-xl font-medium">
+              Handshake AI &mdash; AI Data Evaluator
+            </h3>
+            <p className="mt-2 opacity-90">Remote | February 2026 &ndash; Present</p>
+            <ul className="mt-3 list-disc pl-6 opacity-90 leading-relaxed">
+              <li>
+                Evaluate text, image, and audio datasets to improve machine
+                learning training quality.
+              </li>
+              <li>
+                Validate annotations and identify inconsistencies to support
+                high-quality AI model development.
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="text-xl font-medium">
+              Data Analyst Workshop &mdash; Data Analyst Trainee
+            </h3>
+            <p className="mt-2 opacity-90">Lancaster, CA | June 2026</p>
+            <ul className="mt-3 list-disc pl-6 opacity-90 leading-relaxed">
+              <li>
+                Built 10+ interactive Tableau and Excel dashboards; used SQL and
+                Python to clean, validate, aggregate, and analyze datasets for
+                trends and decision-making.
+              </li>
+              <li>
+                Analyzed a 5,811-record air-quality and health dataset using
+                pandas, NumPy, and SciPy; performed missing-value, duplicate,
+                and IQR outlier checks.
               </li>
             </ul>
           </div>
